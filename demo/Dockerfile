@@ -1,4 +1,4 @@
-FROM php:8.4.8-apache-bookworm
+FROM php:8.4.14-apache-bookworm
 
 ARG SHIFTSEC_DEMO_SOURCE=https://github.com/shift-sec-ai/shiftsec-demo
 ARG SHIFTSEC_DEMO_REVISION=""
